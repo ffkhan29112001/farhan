@@ -1,0 +1,5 @@
+echo "Summary
+Step	Command
+Pull remote changes	git pull origin feature1 --rebase
+Resolve conflicts (if any)	git add <file> + git rebase --continue
+Push your branch	git push origin "
